@@ -49,11 +49,11 @@ pip install opencv-python numpy
 # Run the script
 python cloak.py
 
-# Wait for background capture (stand out of frame).
+Wait for background capture (stand out of frame).
 
-# Open the GUI window → select your cloak color (Blue, Red, or Green).
+Open the GUI window → select your cloak color (Blue, Red, or Green).
 
-# Wear your cloak & enjoy disappearing like Harry Potter 🪄.
+Wear your cloak & enjoy disappearing like Harry Potter 🪄.
 
 ---
 
